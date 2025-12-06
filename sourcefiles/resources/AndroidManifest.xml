@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="19100318" android:versionName="1.2.5" package="com.zoundindustries.marshall">
+    <uses-sdk android:minSdkVersion="15" android:targetSdkVersion="26"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission-sdk-23 android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <supports-screens android:smallScreens="false" android:normalScreens="true" android:largeScreens="true" android:xlargeScreens="true"/>
+    <application android:theme="@style/MarshallAppTheme" android:label="@string/marshall_app_name" android:icon="@mipmap/ic_marshall" android:name="com.zoundindustries.marshall.MarshallApplicationFlavor" android:allowBackup="true" android:largeHeap="true" android:supportsRtl="true" android:roundIcon="@mipmap/ic_marshall_round">
+        <activity android:theme="@style/MarhallSplashScreenTheme" android:name="com.zoundindustries.marshall.SplashscreenActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.zoundindustries.marshall.setup.normalSetup.ScanNewSpeakersActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.ConfigureFriendlyNameActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.ConfigureWiFiActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.ConfigureWiFiPasswordActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.SetupFinalizingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.SetupSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.SetupFailedActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.tutorial.SetupTutorialActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.presets.PresetsFinalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.presets.ChoosePresetsTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.SpotifyAuthenticationActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="urbanears" android:host="spotify-callback"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.SpotifyLinkingSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.SetPresetsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.PresetsListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.AllFinishedActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.UsingPresetsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.normalSetup.FinalSetupActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.myHome.HomeActivity" android:clearTaskOnLaunch="true" android:launchMode="singleTask" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="com.zoundindustries.marshall"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.zoundindustries.marshall.source.SourcesActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.source.apps.SpotifyAppActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.source.apps.GoogleCastAppActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.source.apps.AirplayAppActivity" android:screenOrientation="portrait"/>
+        <activity android:theme="@style/MarshallSlideToDismissActivityTheme" android:name="com.zoundindustries.marshall.nowPlaying.NowPlayingGuestSpeakers" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.castTos.CastTosIntroductionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.solo.speaker.SettingsSpeakerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.solo.aboutSpeaker.AboutSpeakerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.volume.VolumeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.browse_ir.BrowseIRActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.presets.replacePresets.ReplacePresetsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.update.UpdateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.about.AboutScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.HiddenSSIDActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.HiddenSSIDAuthTypeChooserActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.HiddenSSIDEncTypeChooserActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.help.HelpActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.help.QuickGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.help.PresentationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.multi.streamingQuality.StreamingQualityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.PresetsAddingFailedActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.webview.EmbeddedWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.about.EndUserLicenceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.about.FreeAndOpenSourceSoftwareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.help.ContactActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.help.OnlineManualActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.apps_lib.multiroom.setup.normalSetup.TroubleshootingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.update.UpdateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.solo.lightIntensity.LightsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.solo.sounds.SoundsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.SettingsSoloMultiSwitchActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.solo.speakerList.SoloSpeakersActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.settings.multi.MultiSpeakersActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.zoundindustries.marshall.setup.presets.ChoosePresetsTypeActivityMarshall" android:screenOrientation="portrait"/>
+        <activity android:theme="@style/Theme.Translucent.NoTitleBar" android:name="com.spotify.sdk.android.authentication.LoginActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="io.fabric.ApiKey" android:value="7f2f16ceef713fbc484ac4eed8d636bebfe33d6b"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="1"/>
+    </application>
+</manifest>

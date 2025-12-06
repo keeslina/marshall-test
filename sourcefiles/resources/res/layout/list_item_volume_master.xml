@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/list_item_volume_master_0" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <com.apps_lib.multiroom.widgets.TextSeekBar android:id="@+id/masterVolumeSeekBar" android:tag="binding_1" android:paddingTop="@dimen/default_margin_small" android:paddingBottom="@dimen/default_margin_small" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_small" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin_small" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:extra_space_on_thumb="false" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:textContent="@string/multi_caps" style="@style/MasterVolumeSeekBar"/>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_hidden_ssid_auth_chooser_0" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginRight="@dimen/default_margin_bigger">
+    <include layout="@layout/toolbar_simple"/>
+    <TextView android:gravity="center" android:id="@+id/titleTextView" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin" android:text="@string/ssid_select_auth_title" android:maxLines="1" style="@style/SSIDTextStyle"/>
+    <View android:background="?android:attr/listDivider" android:layout_width="match_parent" android:layout_height="1dp"/>
+    <ListView android:id="@+id/authOptionsListView" android:layout_width="match_parent" android:layout_height="match_parent" android:headerDividersEnabled="true"/>
+</LinearLayout>

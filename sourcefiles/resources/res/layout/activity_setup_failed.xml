@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_failed_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:gravity="center" android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/setup.android.title_failed" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="8%" style="?attr/DialogTitle"/>
+        <ScrollView android:fadingEdgeLength="@dimen/default_margin_bigger" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="17dp" android:layout_above="@+id/exitSetup" android:layout_below="@+id/title" android:requiresFadingEdge="vertical" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginLeftPercent="12%" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_marginRightPercent="13%">
+            <TextView android:gravity="center" android:id="@+id/completeSetupDescription" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/setup_complete_couldnt_find_speaker_description" style="@style/TextSmallMediumWhite"/>
+        </ScrollView>
+        <Button android:id="@+id/exitSetup" android:layout_marginTop="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin_bigger" android:text="@string/common_back" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

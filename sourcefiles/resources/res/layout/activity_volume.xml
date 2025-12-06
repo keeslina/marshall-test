@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/rootView" android:tag="layout/activity_volume_0" android:background="@drawable/bg_volume_window" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+    <View android:background="@drawable/default_background" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <RelativeLayout android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize">
+        <ToggleButton android:id="@+id/muteAllToggleButton" android:layout_width="wrap_content" android:layout_height="32dp" android:layout_marginLeft="@dimen/activity_horizontal_margin" android:layout_centerVertical="true" style="@style/ToggleButtonVolumeScreen"/>
+        <TextView android:textAppearance="?attr/NoSpekaersFoundToolbarTextview" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/volume_caps" android:layout_centerHorizontal="true" android:layout_centerVertical="true"/>
+        <ImageButton android:id="@+id/upButton" android:src="@drawable/ic_up_arrow_two_states" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/ActionBarButton"/>
+    </RelativeLayout>
+    <android.support.v7.widget.RecyclerView android:id="@+id/listVolume" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/actionBar" android:layout_alignParentBottom="true"/>
+</RelativeLayout>

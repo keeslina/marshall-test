@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_presets_list_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_setup_tutorial_and_presets"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/default_margin_bigger">
+        <ListView android:id="@+id/presetsListView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/buttonOk" android:footerDividersEnabled="false" android:overScrollFooter="@android:color/transparent" style="?attr/DefaultListView"/>
+        <ProgressBar android:layout_gravity="center" android:id="@+id/empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" style="@style/LoadingIndicator"/>
+        <Button android:id="@+id/buttonOk" android:layout_marginTop="@dimen/default_margin" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginBottomPercent="6%" style="?attr/DefaultButtonTextChanged"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

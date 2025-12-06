@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="auth_types_array">
+        <item>Open</item>
+        <item>Pre-Shared Key</item>
+        <item>WPA</item>
+        <item>WPA2</item>
+    </array>
+    <array name="bonjour_service_type_array">
+        <item>_zound._tcp.local.</item>
+    </array>
+    <array name="enc_types_array">
+        <item>None</item>
+        <item>WEP</item>
+        <item>TKIP</item>
+        <item>AES</item>
+    </array>
+    <array name="firmware_blacklist">
+    </array>
+    <array name="suggested_devices_name_parts_array">
+        <item>Acton</item>
+        <item>Stanmore</item>
+        <item>Woburn</item>
+    </array>
+    <array name="vendor_id_array">
+        <item>zound_001</item>
+        <item>zound_002</item>
+    </array>
+</resources>

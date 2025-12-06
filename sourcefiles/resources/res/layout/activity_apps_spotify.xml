@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_apps_spotify_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@+id/spotifyImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_biggest" android:layout_marginBottom="@dimen/default_margin_bigger" android:src="@drawable/ic_spotify_with_text"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/activity_horizontal_margin" android:layout_marginRight="@dimen/activity_horizontal_margin">
+        <TextView android:gravity="center" android:id="@+id/textViewSpotifyPresentation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/carousel.spotify_presentation" style="@style/SpotifyTextMarshall"/>
+        <TextView android:id="@+id/stepsToPlayFromSpotifyTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/carousel.spotify_steps" style="@style/SpotifyTextMarshall"/>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_horizontal" android:paddingLeft="@dimen/activity_horizontal_margin" android:paddingRight="@dimen/activity_horizontal_margin" android:paddingBottom="@dimen/activity_vertical_margin" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/buttonGetSpotify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin_small" android:text="@string/carousel.get_spotify_caps" android:layout_above="@+id/buttonCancel" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonOpenSpotify" android:paddingLeft="75dp" android:paddingRight="70dp" android:text="@string/carousel.open_spotify_caps" android:drawableLeft="@drawable/ic_spotify_inside_button" android:layout_above="@+id/buttonCancel" style="?attr/DefaultButton"/>
+        <Button android:layout_gravity="bottom" android:id="@+id/buttonCancel" android:layout_marginTop="@dimen/default_margin_small" android:text="@string/common_back" android:layout_alignParentBottom="true" style="?attr/TransparentButton"/>
+    </RelativeLayout>
+</LinearLayout>

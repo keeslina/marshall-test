@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/fragment_source_preset_0" android:paddingTop="@dimen/default_margin" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0">
+    <FrameLayout android:id="@+id/container" android:adjustViewBounds="true" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_aspectRatio="100%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_heightPercent="50%">
+        <ImageView android:tag="binding_1" android:background="@color/transparent" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:adjustViewBounds="true"/>
+        <FrameLayout android:id="@+id/artworkContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleX="0.9" android:scaleY="0.9">
+            <ImageView android:id="@+id/artworkImageView" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="match_parent" android:adjustViewBounds="true"/>
+            <RelativeLayout android:id="@+id/spotifyAuthenticationRequiredNoteContainer" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="match_parent">
+                <TextView android:gravity="center" android:id="@+id/spotifyAuthenticationRequiredNote" android:tag="binding_4" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin_small" android:layout_marginBottom="@dimen/default_margin" android:text="@string/spotify_error_artwork" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/default_margin_small" android:layout_marginEnd="@dimen/default_margin_small"/>
+            </RelativeLayout>
+            <ImageView android:id="@+id/artworkAnimationViewBackground" android:background="@color/preset_animation_black" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:adjustViewBounds="true"/>
+            <LinearLayout android:orientation="vertical" android:id="@+id/artworkAnimationViewForeground" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="match_parent" android:adjustViewBounds="true" android:weightSum="10">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="6">
+                    <ImageView android:id="@+id/artworkAnimationViewIcon" android:layout_width="50dp" android:layout_height="35dp" android:layout_marginBottom="@dimen/default_margin_small" android:src="@drawable/ic_preset_success_anim" android:layout_alignParentBottom="true" android:layout_centerInParent="true"/>
+                </RelativeLayout>
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="4">
+                    <TextView android:gravity="center" android:id="@+id/artworkAnimationViewTitle" android:layout_width="200dp" android:layout_height="wrap_content" android:text="@string/radio_station_added" android:layout_alignParentTop="true" android:layout_centerInParent="true" style="@style/PresetAnimTextStyle"/>
+                </RelativeLayout>
+            </LinearLayout>
+        </FrameLayout>
+    </FrameLayout>
+    <android.support.percent.PercentRelativeLayout android:id="@+id/buttonsLayout" android:layout_width="match_parent" android:layout_below="@+id/container" android:alpha="0" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_heightPercent="50%">
+        <FrameLayout android:id="@+id/presetTypeLayout" android:layout_width="match_parent" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:layout_heightPercent="12%" xmlns:ns5="http://schemas.android.com/apk/res-auto" ns5:layout_marginTopPercent="7%">
+            <TextView android:gravity="center" android:layout_gravity="center" android:id="@+id/presetSourceText" android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/PresetTypeText"/>
+            <ImageView android:layout_gravity="center" android:tag="binding_6" android:layout_width="67dp" android:layout_height="20dp" android:src="@drawable/ic_spotify_with_text" android:alpha="0.9"/>
+        </FrameLayout>
+        <android.support.percent.PercentRelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/presetButtonsLayout" android:layout_width="match_parent" android:layout_below="@+id/presetTypeLayout" xmlns:ns6="http://schemas.android.com/apk/res-auto" ns6:layout_heightPercent="14%" xmlns:ns7="http://schemas.android.com/apk/res-auto" ns7:layout_marginTopPercent="7%">
+            <ImageButton android:layout_gravity="center_vertical" android:id="@+id/addPresetButton" android:tag="binding_7" android:background="@color/transparent" android:visibility="visible" android:layout_height="match_parent" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_alignParentStart="true" xmlns:ns8="http://schemas.android.com/apk/res-auto" ns8:layout_widthPercent="15%"/>
+            <ImageButton android:layout_gravity="center_vertical" android:id="@+id/undoAddPresetButton" android:tag="binding_8" android:background="@color/transparent" android:visibility="gone" android:layout_height="match_parent" android:src="@drawable/ic_undo_preset" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_alignParentStart="true" xmlns:ns9="http://schemas.android.com/apk/res-auto" ns9:layout_widthPercent="15%"/>
+            <View android:layout_gravity="center_vertical" android:id="@+id/fakeViewAdd" android:background="@color/transparent" android:visibility="gone" android:layout_height="match_parent" android:layout_alignParentLeft="true" android:layout_centerInParent="true" android:layout_alignParentStart="true" xmlns:ns10="http://schemas.android.com/apk/res-auto" ns10:layout_widthPercent="15%"/>
+            <TextView android:textAppearance="@style/TextMediumWhite" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_vertical" android:id="@+id/presetName" android:tag="binding_9" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignLeft="@+id/addPresetButton" android:layout_alignRight="@+id/deletePresetButton" android:layout_centerInParent="true" android:layout_alignStart="@+id/addPresetButton" android:layout_alignEnd="@+id/deletePresetButton" xmlns:ns11="http://schemas.android.com/apk/res-auto" ns11:layout_marginEndPercent="20%" xmlns:ns12="http://schemas.android.com/apk/res-auto" ns12:layout_marginLeftPercent="20%" xmlns:ns13="http://schemas.android.com/apk/res-auto" ns13:layout_marginRightPercent="20%" xmlns:ns14="http://schemas.android.com/apk/res-auto" ns14:layout_marginStartPercent="20%" xmlns:ns15="http://schemas.android.com/apk/res-auto" ns15:layout_widthPercent="60%"/>
+            <ImageButton android:id="@+id/deletePresetButton" android:tag="binding_10" android:background="@color/transparent" android:layout_height="match_parent" android:src="@drawable/ic_delete_preset" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_alignParentEnd="true" xmlns:ns16="http://schemas.android.com/apk/res-auto" ns16:layout_widthPercent="15%"/>
+            <ImageButton android:id="@+id/redoDeletePresetButton" android:tag="binding_11" android:background="@color/transparent" android:visibility="gone" android:layout_height="match_parent" android:src="@drawable/ic_undo_preset" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_alignParentEnd="true" xmlns:ns17="http://schemas.android.com/apk/res-auto" ns17:layout_widthPercent="15%"/>
+            <ImageButton android:id="@+id/fakeViewDelete" android:background="@color/transparent" android:visibility="gone" android:layout_height="match_parent" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_alignParentEnd="true" xmlns:ns18="http://schemas.android.com/apk/res-auto" ns18:layout_widthPercent="15%"/>
+        </android.support.percent.PercentRelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@+id/presetButtonsLayout" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <View android:focusableInTouchMode="false" android:visibility="invisible" android:clickable="false" android:longClickable="false" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+            <FrameLayout android:id="@+id/playPauseLayout" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1">
+                <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageButton android:id="@+id/playButton" android:tag="binding_12" android:layout_marginLeft="6dp" android:src="@drawable/ic_btn_play_big" android:layout_marginStart="6dp" style="@style/PlayPauseButton"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:tag="binding_13" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_circle"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageButton android:id="@+id/pauseButton" android:tag="binding_14" android:src="@drawable/btn_pause_with_circle_two_states" style="@style/PlayPauseButton"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageButton android:id="@+id/stopButton" android:tag="binding_15" android:src="@drawable/btn_stop_with_circle_two_states" style="@style/PlayPauseButton"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ProgressBar android:layout_gravity="center" android:tag="binding_16" android:layout_marginRight="2dp" android:indeterminate="true" style="@style/BufferingProgress"/>
+                </LinearLayout>
+            </FrameLayout>
+            <View android:focusableInTouchMode="false" android:visibility="invisible" android:clickable="false" android:longClickable="false" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"/>
+        </LinearLayout>
+    </android.support.percent.PercentRelativeLayout>
+</android.support.percent.PercentRelativeLayout>

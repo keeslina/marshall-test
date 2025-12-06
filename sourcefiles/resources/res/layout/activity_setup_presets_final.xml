@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_presets_final_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_setup_tutorial_and_presets"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:fadingEdgeLength="@dimen/default_margin_bigger" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_biggest" android:layout_marginBottom="@dimen/default_margin" android:layout_above="@+id/buttonOk" android:layout_alignParentTop="true" android:requiresFadingEdge="vertical">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center" android:id="@+id/presetPresentationTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/setup.presets_final_description" style="@style/TextSmallMediumWhite"/>
+                <ImageView android:layout_gravity="center" android:id="@+id/presets_knob" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin" android:src="@drawable/ic_presets_knob"/>
+            </LinearLayout>
+        </ScrollView>
+        <Button android:id="@+id/buttonOk" android:text="@string/got_it_caps" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginBottomPercent="6%" style="?attr/DefaultButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

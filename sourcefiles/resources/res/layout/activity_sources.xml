@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.sothree.slidinguppanel.SlidingUpPanelLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="bottom" android:id="@+id/sliding_layout" android:tag="layout/activity_sources_0" android:layout_width="match_parent" android:layout_height="match_parent" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:umanoPanelHeight="50dp">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar_sources"/>
+        <com.apps_lib.multiroom.widgets.TabsViewPager android:id="@+id/sourceTabsViewPager" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginBottom="@dimen/default_margin_very_small" android:layout_weight="0"/>
+        <android.support.v4.view.ViewPager android:id="@+id/sourcesViewPager" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    </LinearLayout>
+    <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@+id/footerFragmentContainer" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="1">
+            <fragment android:name="com.zoundindustries.marshall.nowPlaying.NowPlayingFooterFragment" android:id="@+id/fragmentNowPlayingFooter" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <LinearLayout android:id="@+id/nowPlayingContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0">
+            <fragment android:name="com.zoundindustries.marshall.nowPlaying.NowPlayingFragment" android:id="@+id/fragmentNowPlaying" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+        </LinearLayout>
+    </FrameLayout>
+</com.sothree.slidinguppanel.SlidingUpPanelLayout>

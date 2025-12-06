@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/fragment_no_new_speaker_found_1_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_power_plug" android:scaleType="centerCrop"/>
+    <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setup.no_speaker_found_help1" android:layout_above="@+id/buttonNext" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginBottomPercent="8%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginLeftPercent="10%" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_marginRightPercent="10%" style="@style/TextNormalWhite"/>
+    <Button android:id="@+id/buttonNext" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/done" android:layout_above="@+id/buttonCancel" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    <Button android:id="@+id/buttonCancel" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/common_cancel" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+</android.support.percent.PercentRelativeLayout>

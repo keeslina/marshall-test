@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ButtonWithLeftIconImpl">
+        <item name="android:gravity">right|center_horizontal|clip_horizontal</item>
+        <item name="android:paddingLeft">@dimen/default_margin_bigger</item>
+        <item name="android:drawablePadding">@dimen/default_margin_small</item>
+        <item name="android:paddingStart">@dimen/default_margin_bigger</item>
+    </style>
+    <style name="DefaultButtonImpl">
+        <item name="android:textSize">20dp</item>
+        <item name="android:textColor">@drawable/btn_default_text_color_selector</item>
+        <item name="android:background">@drawable/btn_default</item>
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginLeft">@dimen/default_margin</item>
+        <item name="android:layout_marginRight">@dimen/default_margin</item>
+        <item name="android:minWidth">321.5dp</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAlignment">center</item>
+        <item name="fontPath">fonts/RobotoCondensed-Bold.ttf</item>
+    </style>
+    <style name="DefaultButtonSmallFilled">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@drawable/btn_default_text_color_selector</item>
+        <item name="android:background">@drawable/btn_small_filled</item>
+        <item name="android:layout_width">72dp</item>
+        <item name="android:layout_height">30dp</item>
+        <item name="android:minWidth">70dp</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+        <item name="android:textAlignment">center</item>
+        <item name="fontPath">fonts/RobotoCondensed-Bold.ttf</item>
+    </style>
+    <style name="EqualizerText">
+        <item name="android:textSize">11dp</item>
+        <item name="android:textColor">@color/colorSmallText</item>
+        <item name="android:gravity">left|center_horizontal|clip_horizontal</item>
+        <item name="android:minEms">3</item>
+        <item name="android:textAlignment">center</item>
+    </style>
+    <style name="RtlOverlay.DialogWindowTitle.AppCompat">
+        <item name="android:textAlignment">viewStart</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.ActionBar.TitleItem">
+        <item name="android:layout_gravity">right|center_horizontal|clip_horizontal</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.DialogTitle.Icon">
+        <item name="android:layout_marginEnd">8dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem">
+        <item name="android:paddingEnd">16dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.InternalGroup">
+        <item name="android:layout_marginStart">16dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.PopupMenuItem.Text">
+        <item name="android:textAlignment">viewStart</item>
+        <item name="android:layout_alignParentStart">true</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown">
+        <item name="android:paddingStart">@dimen/abc_dropdownitem_text_padding_left</item>
+        <item name="android:paddingEnd">4dp</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Icon1">
+        <item name="android:layout_alignParentStart">true</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Icon2">
+        <item name="android:layout_toStartOf">@id/edit_query</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Query">
+        <item name="android:layout_alignParentEnd">true</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.Search.DropDown.Text">
+        <item name="android:layout_toStartOf">@android:id/icon2</item>
+        <item name="android:layout_toEndOf">@android:id/icon1</item>
+    </style>
+    <style name="RtlOverlay.Widget.AppCompat.SearchView.MagIcon">
+        <item name="android:layout_marginStart">@dimen/abc_dropdownitem_text_padding_left</item>
+    </style>
+    <style name="RtlUnderlay.Widget.AppCompat.ActionButton">
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+    </style>
+    <style name="RtlUnderlay.Widget.AppCompat.ActionButton.Overflow">
+        <item name="android:paddingStart">@dimen/abc_action_bar_overflow_padding_start_material</item>
+        <item name="android:paddingEnd">@dimen/abc_action_bar_overflow_padding_end_material</item>
+    </style>
+    <style name="SetupPresetCheckbox">
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">0dp</item>
+        <item name="android:layout_marginRight">@dimen/default_margin_small</item>
+        <item name="android:layout_marginBottom">0dp</item>
+        <item name="android:button">@drawable/preset_checkbox_selector</item>
+        <item name="android:textOn">@null</item>
+        <item name="android:textOff">@null</item>
+        <item name="android:layout_marginEnd">@dimen/default_margin_small</item>
+    </style>
+</resources>

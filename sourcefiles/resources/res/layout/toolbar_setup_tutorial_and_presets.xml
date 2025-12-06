@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/toolbar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+    <TextView android:textAppearance="?android:attr/textAppearanceLarge" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/titleTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="-30dp" style="?attr/DialogTitle"/>
+</android.support.v7.widget.Toolbar>

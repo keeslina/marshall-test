@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="abc_config_activityDefaultDur">220</integer>
+    <integer name="abc_config_activityShortDur">150</integer>
+    <integer name="cancel_button_image_alpha">127</integer>
+    <integer name="config_tooltipAnimTime">150</integer>
+    <integer name="mediumAnimTime">400</integer>
+    <integer name="pre_populating_presets_in_animation_duration">200</integer>
+    <integer name="pre_populating_presets_offset">550</integer>
+    <integer name="pre_populating_presets_out_animation_duration">250</integer>
+    <integer name="shortAnimTime">200</integer>
+    <integer name="status_bar_notification_info_maxnum">999</integer>
+</resources>

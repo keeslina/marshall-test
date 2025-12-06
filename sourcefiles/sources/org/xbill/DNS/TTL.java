@@ -1,0 +1,163 @@
+package org.xbill.DNS;
+
+public final class TTL {
+    public static final long MAX_VALUE = 2147483647L;
+
+    private TTL() {
+    }
+
+    static void check(long i) {
+        if (i < 0 || i > MAX_VALUE) {
+            throw new InvalidTTLException(i);
+        }
+    }
+
+    /* JADX WARNING: Code restructure failed: missing block: B:21:0x0053, code lost:
+        r6 = r6 * 24;
+     */
+    /* JADX WARNING: Code restructure failed: missing block: B:22:0x0056, code lost:
+        r6 = r6 * 60;
+     */
+    /* JADX WARNING: Code restructure failed: missing block: B:23:0x0059, code lost:
+        r6 = r6 * 60;
+     */
+    /* JADX WARNING: Code restructure failed: missing block: B:24:0x005c, code lost:
+        r4 = r4 + r6;
+        r6 = 0;
+     */
+    /* JADX WARNING: Code restructure failed: missing block: B:25:0x0066, code lost:
+        if (r4 <= 4294967295L) goto L_0x006e;
+     */
+    /* JADX WARNING: Code restructure failed: missing block: B:27:0x006d, code lost:
+        throw new java.lang.NumberFormatException();
+     */
+    /* Code decompiled incorrectly, please refer to instructions dump. */
+    public static long parse(java.lang.String r12, boolean r13) {
+        /*
+            if (r12 == 0) goto L_0x0013
+            int r8 = r12.length()
+            if (r8 == 0) goto L_0x0013
+            r8 = 0
+            char r8 = r12.charAt(r8)
+            boolean r8 = java.lang.Character.isDigit(r8)
+            if (r8 != 0) goto L_0x0019
+        L_0x0013:
+            java.lang.NumberFormatException r8 = new java.lang.NumberFormatException
+            r8.<init>()
+            throw r8
+        L_0x0019:
+            r6 = 0
+            r4 = 0
+            r1 = 0
+        L_0x001e:
+            int r8 = r12.length()
+            if (r1 >= r8) goto L_0x0071
+            char r0 = r12.charAt(r1)
+            r2 = r6
+            boolean r8 = java.lang.Character.isDigit(r0)
+            if (r8 == 0) goto L_0x0043
+            r8 = 10
+            long r8 = r8 * r6
+            int r10 = java.lang.Character.getNumericValue(r0)
+            long r10 = (long) r10
+            long r6 = r8 + r10
+            int r8 = (r6 > r2 ? 1 : (r6 == r2 ? 0 : -1))
+            if (r8 >= 0) goto L_0x006e
+            java.lang.NumberFormatException r8 = new java.lang.NumberFormatException
+            r8.<init>()
+            throw r8
+        L_0x0043:
+            char r8 = java.lang.Character.toUpperCase(r0)
+            switch(r8) {
+                case 68: goto L_0x0053;
+                case 72: goto L_0x0056;
+                case 77: goto L_0x0059;
+                case 83: goto L_0x005c;
+                case 87: goto L_0x0050;
+                default: goto L_0x004a;
+            }
+        L_0x004a:
+            java.lang.NumberFormatException r8 = new java.lang.NumberFormatException
+            r8.<init>()
+            throw r8
+        L_0x0050:
+            r8 = 7
+            long r6 = r6 * r8
+        L_0x0053:
+            r8 = 24
+            long r6 = r6 * r8
+        L_0x0056:
+            r8 = 60
+            long r6 = r6 * r8
+        L_0x0059:
+            r8 = 60
+            long r6 = r6 * r8
+        L_0x005c:
+            long r4 = r4 + r6
+            r6 = 0
+            r8 = 4294967295(0xffffffff, double:2.1219957905E-314)
+            int r8 = (r4 > r8 ? 1 : (r4 == r8 ? 0 : -1))
+            if (r8 <= 0) goto L_0x006e
+            java.lang.NumberFormatException r8 = new java.lang.NumberFormatException
+            r8.<init>()
+            throw r8
+        L_0x006e:
+            int r1 = r1 + 1
+            goto L_0x001e
+        L_0x0071:
+            r8 = 0
+            int r8 = (r4 > r8 ? 1 : (r4 == r8 ? 0 : -1))
+            if (r8 != 0) goto L_0x0078
+            r4 = r6
+        L_0x0078:
+            r8 = 4294967295(0xffffffff, double:2.1219957905E-314)
+            int r8 = (r4 > r8 ? 1 : (r4 == r8 ? 0 : -1))
+            if (r8 <= 0) goto L_0x0087
+            java.lang.NumberFormatException r8 = new java.lang.NumberFormatException
+            r8.<init>()
+            throw r8
+        L_0x0087:
+            r8 = 2147483647(0x7fffffff, double:1.060997895E-314)
+            int r8 = (r4 > r8 ? 1 : (r4 == r8 ? 0 : -1))
+            if (r8 <= 0) goto L_0x0093
+            if (r13 == 0) goto L_0x0093
+            r4 = 2147483647(0x7fffffff, double:1.060997895E-314)
+        L_0x0093:
+            return r4
+        */
+        throw new UnsupportedOperationException("Method not decompiled: org.xbill.DNS.TTL.parse(java.lang.String, boolean):long");
+    }
+
+    public static long parseTTL(String s) {
+        return parse(s, true);
+    }
+
+    public static String format(long ttl) {
+        check(ttl);
+        StringBuffer sb = new StringBuffer();
+        long secs = ttl % 60;
+        long ttl2 = ttl / 60;
+        long mins = ttl2 % 60;
+        long ttl3 = ttl2 / 60;
+        long hours = ttl3 % 24;
+        long ttl4 = ttl3 / 24;
+        long days = ttl4 % 7;
+        long weeks = ttl4 / 7;
+        if (weeks > 0) {
+            sb.append(new StringBuffer().append(weeks).append("W").toString());
+        }
+        if (days > 0) {
+            sb.append(new StringBuffer().append(days).append("D").toString());
+        }
+        if (hours > 0) {
+            sb.append(new StringBuffer().append(hours).append("H").toString());
+        }
+        if (mins > 0) {
+            sb.append(new StringBuffer().append(mins).append("M").toString());
+        }
+        if (secs > 0 || (weeks == 0 && days == 0 && hours == 0 && mins == 0)) {
+            sb.append(new StringBuffer().append(secs).append("S").toString());
+        }
+        return sb.toString();
+    }
+}

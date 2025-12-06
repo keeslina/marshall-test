@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_about_screen_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@+id/aboutListView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/containerLayout" android:layout_alignParentTop="true" android:footerDividersEnabled="false" android:overScrollFooter="@android:color/transparent"/>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/containerLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/default_margin_bigger" android:layout_alignParentBottom="true">
+            <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_screen_marshall_multi_room"/>
+            <TextView android:gravity="center" android:id="@+id/textViewVersion" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/about_screen_version"/>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

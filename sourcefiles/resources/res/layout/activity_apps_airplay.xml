@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_apps_airplay_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:src="@drawable/ic_airplay_big" android:layout_centerHorizontal="true"/>
+        <TextView android:textAppearance="@style/TextMediumWhite" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/airplay_description" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="15%"/>
+        <Button android:layout_gravity="bottom" android:id="@+id/buttonCancel" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/common_back" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

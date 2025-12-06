@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/list_item_volume_screen_master_0" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin" android:text="@string/volume_multi" style="@style/MarshallVolumeScreenSeekBarLabel"/>
+        <com.apps_lib.multiroom.widgets.TextSeekBar android:id="@+id/masterVolumeSeekBar" android:tag="binding_1" android:paddingTop="@dimen/default_margin_small" android:paddingBottom="@dimen/default_margin_small" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/MarshallMasterVolumeSeekBar"/>
+    </LinearLayout>
+</FrameLayout>

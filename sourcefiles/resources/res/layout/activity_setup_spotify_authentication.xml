@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_spotify_authentication_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_spotify_linking"/>
+    <RelativeLayout android:paddingLeft="@dimen/default_margin_biggest" android:paddingRight="@dimen/default_margin_biggest" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/default_margin_bigger">
+        <ScrollView android:fadingEdgeLength="@dimen/default_margin_bigger" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:layout_above="@+id/buttonConnect" android:layout_alignParentTop="true" android:requiresFadingEdge="vertical">
+            <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setup.connect_spotify_description" style="@style/SpotifyTextMarshall"/>
+        </ScrollView>
+        <Button android:id="@+id/buttonConnect" android:layout_marginBottom="@dimen/default_margin" android:text="@string/setup.connect_to_spotify_caps" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    </RelativeLayout>
+</LinearLayout>

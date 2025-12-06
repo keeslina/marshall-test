@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center" android:orientation="vertical" android:tag="layout/activity_setup_presets_set_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_setup_tutorial_and_presets"/>
+    <android.support.percent.PercentRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/default_margin">
+        <FrameLayout android:orientation="horizontal" android:id="@+id/containerLayout" android:layout_width="match_parent" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_heightPercent="25%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginTopPercent="5%">
+            <TextView android:gravity="center" android:id="@+id/textViewPresetNumber" android:layout_width="match_parent" android:layout_height="match_parent" android:textAlignment="center" style="@style/PresetNumberAnimation"/>
+            <TextView android:gravity="center" android:id="@+id/textViewAddingPresetsDescription" android:layout_width="match_parent" android:layout_height="match_parent" android:textAlignment="center" style="@style/MarshallVolumeScreenSeekBarLabel"/>
+        </FrameLayout>
+        <ImageView android:id="@+id/knobLabels" android:paddingLeft="14dp" android:visibility="gone" android:layout_width="280dp" android:layout_height="280dp" android:src="@drawable/knob_labels" android:layout_below="@+id/containerLayout" android:layout_centerInParent="true" android:paddingStart="14dp"/>
+        <ImageView android:id="@+id/presetsKnob" android:visibility="gone" android:layout_width="230dp" android:layout_height="230dp" android:layout_marginTop="33dp" android:layout_below="@+id/containerLayout" android:layout_centerInParent="true"/>
+        <FrameLayout android:layout_width="match_parent" android:layout_alignParentTop="true" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_heightPercent="75%" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:layout_marginTopPercent="12.5%">
+            <LinearLayout android:gravity="top|center_vertical|center_horizontal|center" android:orientation="vertical" android:id="@+id/progressActivating" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="@dimen/default_margin">
+                <ProgressBar android:visibility="visible" android:layout_marginBottom="@dimen/default_margin_small" style="?attr/LoadingIndicatorBig"/>
+                <TextView android:gravity="center" android:id="@+id/textViewRetrievingPresets" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin" android:text="@string/retrieving_presets_data" android:textAlignment="center" style="@style/TextSmallMediumWhite"/>
+            </LinearLayout>
+        </FrameLayout>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

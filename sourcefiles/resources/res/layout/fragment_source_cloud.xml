@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/activePart" android:tag="layout/fragment_source_cloud_0" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0">
+    <Space android:layout_width="match_parent" android:layout_height="@dimen/default_margin_biggest"/>
+    <Button android:layout_gravity="center_horizontal" android:id="@+id/buttonActivateIR" android:tag="binding_1" style="?attr/DefaultButton"/>
+    <TextView android:textAppearance="@style/TextMediumWhite" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginTop="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin" android:text="@string/carousel_cloud_msg"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:gravity="center" android:layout_gravity="center_horizontal" android:id="@+id/buttonSpotifyConnect" android:tag="binding_2" android:maxWidth="250dp" android:layout_centerInParent="true" style="?attr/ButtonCloud"/>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:layout_marginRight="@dimen/cloud_source_icon_margin_right" android:src="@drawable/ic_spotify_inside_button" android:minHeight="@dimen/button_height"/>
+                <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/button_height" android:text="@string/cloud_source_spotify" style="@style/ButtonCloudTextStyle"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:layout_gravity="center_horizontal" android:id="@+id/buttonGoogleCast" android:tag="binding_3" android:paddingLeft="35dp" android:paddingRight="30dp" android:maxWidth="250dp" android:text="@string/cloud_source_chromecast" android:drawableLeft="@drawable/ic_chromecast_inside_button" android:layout_centerInParent="true" style="?attr/ButtonCloud"/>
+        </RelativeLayout>
+    </FrameLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:layout_gravity="center_horizontal" android:id="@+id/buttonAirplay" android:tag="binding_4" android:maxWidth="250dp" android:layout_centerInParent="true" style="?attr/ButtonCloud"/>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1dp" android:layout_marginRight="@dimen/cloud_source_icon_margin_right" android:src="@drawable/ic_airplay_inside_button" android:minHeight="@dimen/button_height"/>
+                <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/button_height" android:text="@string/cloud_source_airplay" style="@style/ButtonCloudTextStyle"/>
+            </LinearLayout>
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

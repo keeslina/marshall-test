@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v4.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/drawer_layout" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/toolbar_for_navigation_drawer"/>
+        <FrameLayout android:id="@+id/layoutContentFragment" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="start" android:background="@drawable/default_background" android:layout_width="300dp" android:layout_height="match_parent">
+        <RelativeLayout android:id="@+id/drawerPaneHeader" android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize">
+            <ImageView android:id="@+id/close_drawer" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:src="@drawable/back_icon" android:layout_centerVertical="true" android:layout_marginStart="@dimen/default_margin"/>
+        </RelativeLayout>
+        <ListView android:id="@+id/navList" android:layout_width="300dp" android:layout_height="match_parent" android:divider="@null" android:choiceMode="singleChoice" android:layout_below="@+id/drawerPaneHeader" android:overScrollFooter="@android:color/transparent"/>
+    </RelativeLayout>
+</android.support.v4.widget.DrawerLayout>

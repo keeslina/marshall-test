@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_gravity="center_vertical" android:layout_width="35dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_small">
+        <ImageView android:layout_gravity="center" android:id="@+id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?attr/IconsHamburgerMenu"/>
+    </FrameLayout>
+    <TextView android:gravity="start" android:layout_gravity="center_vertical" android:id="@+id/title" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin" android:layout_weight="1" style="?attr/TextHamburgerMenu"/>
+    <ImageView android:layout_gravity="center_vertical" android:id="@+id/imageViewChevron" android:visibility="visible" android:layout_width="20dp" android:layout_height="20dp" android:layout_marginTop="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_small" android:layout_marginBottom="@dimen/default_margin" style="?attr/DisclosureArrowHamburgerMenu"/>
+</LinearLayout>

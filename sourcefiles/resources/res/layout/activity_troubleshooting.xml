@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_troubleshooting_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.percent.PercentRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:gravity="center" android:id="@+id/titleView" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/setup.troubleshooting.title" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="15%" style="?attr/DialogTitle"/>
+        <ScrollView android:fadingEdgeLength="@dimen/default_margin_bigger" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:layout_marginBottom="@dimen/default_margin_small" android:layout_above="@+id/buttonRestartApp" android:layout_below="@+id/titleView" android:requiresFadingEdge="vertical">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center" android:id="@+id/tvContent1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin" android:text="@string/setup.troubleshooting.content1" style="@style/TextSmallMediumWhite"/>
+                <TextView android:id="@+id/tvContent2" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/setup.troubleshooting.content2" style="@style/TextSmallMediumWhite"/>
+            </LinearLayout>
+        </ScrollView>
+        <Button android:id="@+id/buttonRestartApp" android:layout_marginBottom="@dimen/default_margin" android:text="@string/setup.troubleshooting.restart_setup_caps" android:layout_above="@+id/buttonContactSupport" android:layout_centerHorizontal="true" android:textAllCaps="true" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonContactSupport" android:layout_marginBottom="@dimen/default_margin" android:text="@string/setup.troubleshooting.contact_support_caps" android:layout_above="@+id/buttonCancel" android:layout_centerHorizontal="true" android:textAllCaps="true" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonCancel" android:layout_marginBottom="@dimen/default_margin_bigger" android:text="@string/common_cancel" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textAllCaps="true" style="?attr/TransparentButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/fragment_setup_tutorial_internet_radio_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="@string/setup_tutorial_internet_radio_description" style="@style/SetupTutorialTextDescription"/>
+    <ImageView android:layout_width="match_parent" android:src="@drawable/ic_baggen_orange_large" android:scaleType="fitCenter" android:layout_alignParentBottom="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_heightPercent="45%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginBottomPercent="20%"/>
+</android.support.percent.PercentRelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_success_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@+id/speakerImageView" android:layout_width="wrap_content" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_heightPercent="36%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginTopPercent="10%"/>
+        <TextView android:gravity="center" android:id="@+id/textSayHello" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/setup.android.say_hello" android:layout_below="@+id/speakerImageView" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_marginTopPercent="2%" style="@style/TextMediumWhite"/>
+        <TextView android:textAppearance="@style/TextAppearance.AppCompat.Headline" android:gravity="center" android:id="@+id/nameOfSpeakerTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/textSayHello" style="@style/TextMediumWhite"/>
+        <Button android:id="@+id/goToCloudTutorialButton" android:text="@string/setup.android.how_it_works" android:layout_above="@+id/buttonSkip" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonSkip" android:layout_marginTop="@dimen/default_margin" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/common.skip_caps" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

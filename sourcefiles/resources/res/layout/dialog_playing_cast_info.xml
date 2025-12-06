@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <View android:background="@drawable/default_background" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/buttonGetGoogleCastApp">
+        <TextView android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/common_note" style="?attr/DialogTitle"/>
+        <TextView android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/cast_playing_info" style="@style/TextSmallMediumWhite"/>
+    </LinearLayout>
+    <ImageButton android:id="@+id/buttonClose" android:background="?attr/selectableItemBackgroundBorderless" android:padding="@dimen/default_margin_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin_small" android:src="@drawable/ic_close_two_states" android:layout_alignParentRight="true"/>
+    <Button android:id="@+id/buttonGetGoogleCastApp" android:layout_marginBottom="@dimen/default_margin" android:text="@string/get_google_cast_app_caps" android:layout_above="@+id/buttonLearnMore" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    <Button android:id="@+id/buttonLearnMore" android:layout_marginBottom="@dimen/default_margin_bigger" android:text="@string/learn_more_caps" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:textAllCaps="true" style="?attr/TransparentButton"/>
+</RelativeLayout>

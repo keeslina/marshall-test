@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/activePart" android:tag="layout/fragment_source_bluetooth_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0">
+    <Space android:layout_width="match_parent" android:layout_height="@dimen/default_margin_biggest"/>
+    <Button android:id="@+id/buttonActivate" android:tag="binding_1" style="?attr/DefaultButton"/>
+    <Button android:id="@+id/buttonPairingMode" android:tag="binding_2" android:layout_marginTop="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin" android:text="@string/enter_pairing_mode_caps" style="?attr/DefaultButton"/>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_bigger">
+            <TextView android:gravity="center_horizontal" android:id="@+id/connectedToTextView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/carousel.connected_to" style="@style/TextNormalWhite"/>
+            <TextView android:id="@+id/nameOfConnectedBluetoothDeviceTextView" android:tag="binding_4" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?attr/TextListItemFirstLine"/>
+        </LinearLayout>
+        <TextView android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/bluetoothNotificationMsgText" android:tag="binding_5" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_bigger" style="@style/TextNormalWhite"/>
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@+id/enterParingModeLayout" android:tag="binding_6" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ProgressBar android:id="@+id/activatingParingMode" android:layout_marginRight="@dimen/default_margin" style="@style/MarshallSpinner"/>
+        <TextView android:id="@+id/textPairingMode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/pairing_mode_caps" style="@style/TextNormalWhite"/>
+    </LinearLayout>
+    <ProgressBar android:id="@+id/activatingProgress" android:tag="binding_7" android:layout_margin="@dimen/default_margin_small" style="@style/LoadingIndicator"/>
+</LinearLayout>

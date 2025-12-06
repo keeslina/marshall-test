@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@+id/focusableLayout" android:tag="layout/activity_setup_friendly_name_0" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center" android:id="@+id/speakerImageView" android:layout_width="wrap_content" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_heightPercent="36%"/>
+        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/editTextFriendlyName" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/friendly_name_hint" android:selectAllOnFocus="true" android:layout_below="@+id/speakerImageView" android:textCursorDrawable="@null" style="@style/EditText"/>
+        <TextView android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@+id/textViewRetrievingFriendlyName" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="@string/setup.android.retrieving_friendly_name" android:selectAllOnFocus="true" android:layout_below="@+id/progressBarRetrievingFriendlyName" android:textCursorDrawable="@null"/>
+        <ProgressBar android:layout_gravity="center" android:id="@+id/progressBarRetrievingFriendlyName" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:layout_below="@+id/editTextFriendlyName"/>
+        <Button android:layout_gravity="center_horizontal" android:id="@+id/buttonNext" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/next_caps" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

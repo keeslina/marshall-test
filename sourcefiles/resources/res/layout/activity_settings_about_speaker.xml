@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_settings_about_speaker_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:id="@+id/speakerNameTextView" android:layout_width="match_parent" android:layout_below="@+id/speakerImageView" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="15%" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/speakerModelTextView" android:layout_below="@+id/speakerNameTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/wifiNetworkNameTextView" android:layout_below="@+id/speakerModelTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/speakerIpTextView" android:layout_below="@+id/wifiNetworkNameTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/speakerMACTextView" android:layout_below="@+id/speakerIpTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/firmwareVersionTextView" android:layout_below="@+id/speakerMACTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <TextView android:id="@+id/googleCastVersionTextView" android:layout_below="@+id/firmwareVersionTextView" style="@style/AboutSpeakerTextItemStyle"/>
+        <Button android:id="@+id/buttonUpdate" android:padding="5dp" android:visibility="gone" android:layout_marginLeft="@dimen/activity_horizontal_margin" android:layout_marginTop="10dp" android:layout_marginRight="@dimen/activity_horizontal_margin" android:layout_marginBottom="@dimen/default_margin_bigger" android:text="@string/about_speaker_update_speaker" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

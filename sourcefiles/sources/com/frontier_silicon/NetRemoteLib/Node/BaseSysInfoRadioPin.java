@@ -1,0 +1,38 @@
+package com.frontier_silicon.NetRemoteLib.Node;
+
+import com.frontier_silicon.NetRemoteLib.Node.NodeInfo;
+
+public class BaseSysInfoRadioPin extends NodeC implements NodeInfo {
+    private static final NodeInfo.NodePrototype Prototype = new NodeInfo.NodePrototype(new NodeInfo.NodePrototype.Arg(NodeInfo.NodePrototype.Arg.ArgDataType.C8, 5));
+
+    public String getName() {
+        return "netRemote.sys.info.radioPin";
+    }
+
+    public long getAddress() {
+        return 269488192;
+    }
+
+    public boolean IsCacheable() {
+        return false;
+    }
+
+    public boolean IsNotifying() {
+        return false;
+    }
+
+    public boolean IsReadOnly() {
+        return false;
+    }
+
+    public NodeInfo.NodePrototype getPrototype() {
+        return Prototype;
+    }
+
+    public BaseSysInfoRadioPin(String value) {
+        super(5, value);
+    }
+
+    BaseSysInfoRadioPin() {
+    }
+}

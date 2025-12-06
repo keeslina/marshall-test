@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <layer-list>
+            <item android:drawable="@drawable/marshall_shape_home_thumb" android:left="-3dp" android:right="-3dp"/>
+        </layer-list>
+    </item>
+</selector>

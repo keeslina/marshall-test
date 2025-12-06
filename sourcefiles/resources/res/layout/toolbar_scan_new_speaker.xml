@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.v7.widget.Toolbar xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/toolbar" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:popupTheme="@style/ThemeOverlay.AppCompat.Light">
+    <ImageView android:layout_gravity="center" android:id="@+id/titleImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/app_logo"/>
+    <TextView android:gravity="center" android:layout_gravity="center" android:id="@+id/titleTextView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="?attr/NoSpekaersFoundToolbarTextview"/>
+    <ImageButton android:layout_gravity="end" android:id="@+id/buttonRefresh" android:visibility="gone" android:src="@drawable/ic_refresh_two_states" style="@style/ActionBarButton"/>
+</android.support.v7.widget.Toolbar>

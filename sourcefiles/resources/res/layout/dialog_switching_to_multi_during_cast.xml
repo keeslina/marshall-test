@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <RelativeLayout android:background="@drawable/default_background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/buttonContinue">
+            <TextView android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/common_note" style="@style/MessageTitleStyle"/>
+            <TextView android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/switch_cast_to_multiroom_info" style="@style/FailedPresetMessageContent"/>
+        </LinearLayout>
+        <Button android:id="@+id/buttonContinue" android:layout_marginBottom="@dimen/default_margin" android:text="@string/common_continue" android:layout_above="@+id/buttonLearnMore" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonLearnMore" android:layout_marginBottom="@dimen/default_margin_bigger" android:text="@string/common_cancel" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </RelativeLayout>
+</RelativeLayout>

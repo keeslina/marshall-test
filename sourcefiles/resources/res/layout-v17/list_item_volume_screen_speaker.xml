@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/list_item_volume_screen_speaker_0" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@+id/speakerIcon" android:tag="binding_1" android:layout_width="0dp" android:layout_height="wrap_content" android:scaleType="fitCenter" android:layout_weight="20"/>
+        <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="50">
+            <TextView android:ellipsize="end" android:id="@+id/speakerName" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:textAllCaps="true" style="@style/MarshallVolumeScreenSpeakerName"/>
+            <TextView android:ellipsize="end" android:id="@+id/soloMulti" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" style="@style/MarshallVolumeScreenSoloMultiLabel"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:tag="binding_4" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/volumeSeekBarContainerLayout" android:tag="binding_5" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:text="@string/volume_volume" android:layout_marginStart="@dimen/default_margin" android:layout_marginEnd="@dimen/default_margin" style="@style/MarshallVolumeScreenSeekBarLabel"/>
+            <com.apps_lib.multiroom.widgets.NoJumpSeekBar android:id="@+id/volumeSeekBar" android:tag="binding_6" android:paddingTop="@dimen/default_margin_very_small" android:paddingBottom="@dimen/default_margin_very_small" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:extra_space_on_thumb="true" style="@style/MarshallVolumeSeekBar"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/animatedLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@+id/bassSeekBarContainerLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:text="@string/volume_bass" android:layout_marginStart="@dimen/default_margin" android:layout_marginEnd="@dimen/default_margin" style="@style/MarshallVolumeScreenSeekBarLabel"/>
+                <com.apps_lib.multiroom.widgets.NoJumpSeekBar android:id="@+id/bassSeekBar" android:tag="binding_7" android:paddingTop="@dimen/default_margin_small" android:paddingBottom="@dimen/default_margin_small" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:extra_space_on_thumb="true" style="@style/MarshallVolumeSeekBar"/>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@+id/trebleSeekBarContainerLayout" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:text="@string/volume_treble" android:layout_marginStart="@dimen/default_margin" android:layout_marginEnd="@dimen/default_margin" style="@style/MarshallVolumeScreenSeekBarLabel"/>
+                <com.apps_lib.multiroom.widgets.NoJumpSeekBar android:id="@+id/trebleSeekBar" android:tag="binding_8" android:paddingTop="@dimen/default_margin_small" android:paddingBottom="@dimen/default_margin_small" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:extra_space_on_thumb="true" style="@style/MarshallVolumeSeekBar"/>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <Button android:id="@+id/buttonExpandEqualiser" android:tag="binding_9" android:paddingTop="7dp" android:layout_width="wrap_content" android:layout_marginLeft="@dimen/activity_horizontal_margin" android:layout_marginBottom="12dp" android:layout_marginStart="@dimen/activity_horizontal_margin" style="@style/DefaultButtonSmallFilled"/>
+</LinearLayout>

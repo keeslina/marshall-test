@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/fragment_no_new_speaker_found_4_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <FrameLayout android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_heightPercent="45%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginTopPercent="10%" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_widthPercent="45%">
+        <ImageView android:layout_gravity="center" android:id="@+id/imagePresets" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_question_container" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:layout_marginTopPercent="6%"/>
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_question"/>
+    </FrameLayout>
+    <TextView android:gravity="center" android:id="@+id/soloMulti" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setup.no_speaker_found_help4" android:layout_above="@+id/buttonDone" android:layout_centerHorizontal="true" xmlns:ns5="http://schemas.android.com/apk/res-auto" ns5:layout_marginBottomPercent="15%" xmlns:ns6="http://schemas.android.com/apk/res-auto" ns6:layout_marginLeftPercent="10%" xmlns:ns7="http://schemas.android.com/apk/res-auto" ns7:layout_marginRightPercent="10%" style="@style/TextNormalWhite"/>
+    <Button android:id="@+id/buttonDone" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/done" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+</android.support.percent.PercentRelativeLayout>

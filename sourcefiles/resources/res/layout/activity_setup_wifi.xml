@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_setup_wifi_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/setup.android.connect_speaker_to_wifi_desc" style="@style/TextSmallMediumWhite"/>
+        <ListView android:id="@+id/listViewWiFiNetworks" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:headerDividersEnabled="true" android:footerDividersEnabled="true" android:overScrollFooter="@android:color/transparent" style="?attr/DefaultListView"/>
+        <ProgressBar android:id="@+id/progressScanning" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginTop="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:indeterminate="false" style="?android:attr/progressBarStyleHorizontal"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:id="@+id/focusableLayout" android:tag="layout/activity_hidden_ssid_0" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginRight="@dimen/default_margin_bigger">
+        <ScrollView android:fadingEdgeLength="@dimen/default_margin_bigger" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/buttonConnect" android:layout_alignParentTop="true" android:requiresFadingEdge="vertical">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:gravity="center" android:id="@+id/titleTextView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin" android:text="@string/ssid_hidden_ssid_title_tv_content" android:maxLines="3" style="@style/SSIDTextStyle"/>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/ssid_network_name" style="@style/SSIDTextStyle.Labels"/>
+                    <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/networkName" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:imeOptions="actionDone" style="@style/SSIDTextStyle.EditText"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="9">
+                        <TextView android:id="@+id/labelAuthType" android:tag="binding_1" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ssid_auth_label" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/authType" android:tag="binding_2" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/ssid_none" android:cursorVisible="false" android:maxLines="1" style="@style/SSIDTextStyle.EditText"/>
+                    </LinearLayout>
+                    <ImageView android:id="@+id/iconAuthType" android:tag="binding_3" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:src="@drawable/ic_next" android:scaleType="centerInside" android:layout_weight="1" android:contentDescription="@string/ssid_tap_this_to_select_a_security_type" android:alpha="0.5"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="9">
+                        <TextView android:id="@+id/labelEncTypes" android:tag="binding_4" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ssid_encryption_label" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/encType" android:tag="binding_5" android:focusable="false" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/ssid_none" android:cursorVisible="false" style="@style/SSIDTextStyle.EditText"/>
+                    </LinearLayout>
+                    <ImageView android:id="@+id/iconEncType" android:tag="binding_6" android:clickable="true" android:layout_width="0dp" android:layout_height="match_parent" android:src="@drawable/ic_next" android:scaleType="centerInside" android:layout_weight="1" android:contentDescription="@string/ssid_tap_this_to_select_a_security_type" android:alpha="0.5"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/ssid_password" style="@style/SSIDTextStyle.Labels"/>
+                    <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/passwordText" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="textPassword" style="@style/SSIDTextStyle.EditText"/>
+                    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/showPasswordLabel" android:tag="binding_7" android:clickable="true" android:layout_width="0dp" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/ssid_show_password" android:layout_weight="9" android:imeOptions="actionDone" style="@style/SSIDTextStyle.CheckLine"/>
+                    <CheckBox android:id="@+id/showPasswordCheckBox" android:tag="binding_8" android:layout_width="0dp" android:layout_height="20dp" android:layout_marginTop="@dimen/default_margin_very_small" android:layout_marginBottom="@dimen/default_margin_very_small" android:layout_weight="1"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@+id/useDhcpLabel" android:tag="binding_9" android:clickable="true" android:layout_width="0dp" android:layout_height="wrap_content" android:hint="@string/ssid_use_dhcp" android:layout_weight="9" style="@style/SSIDTextStyle.CheckLine"/>
+                    <CheckBox android:id="@+id/useDhcpCheckBox" android:tag="binding_10" android:layout_width="0dp" android:layout_height="20dp" android:layout_marginTop="@dimen/default_margin_very_small" android:layout_marginBottom="@dimen/default_margin_very_small" android:checked="true" android:layout_weight="1"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/dhcpLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/ip_address" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/ipAddress" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="text" style="@style/SSIDTextStyle.EditText"/>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/subnet_mask" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/subnetMask" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="text" style="@style/SSIDTextStyle.EditText"/>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/gateway_address" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/gatewayAddress" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="text" style="@style/SSIDTextStyle.EditText"/>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/primary_address" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/primaryAddress" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="text" style="@style/SSIDTextStyle.EditText"/>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:text="@string/secondary_address" style="@style/SSIDTextStyle.Labels"/>
+                        <com.apps_lib.multiroom.widgets.EditTextWithBackEvent android:id="@+id/secondaryAddress" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/ssid_edit_text_size" android:hint="@string/empty_preset" android:inputType="text" style="@style/SSIDTextStyle.EditText"/>
+                        <View android:layout_width="match_parent" android:layout_height="1dp" style="@style/SSIDTextStyle.Divider"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+        <Button android:id="@+id/buttonConnect" android:tag="binding_11" android:padding="5dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/default_margin_bigger" android:text="@string/ssid_hidden_ssid_connect_btn" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </RelativeLayout>
+</LinearLayout>

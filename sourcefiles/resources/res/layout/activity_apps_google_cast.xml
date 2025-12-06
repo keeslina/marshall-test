@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_apps_google_cast_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/default_margin_biggest">
+        <ImageView android:id="@+id/googleCastImageView" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin_biggest" android:src="@drawable/ic_chromecast" android:layout_centerHorizontal="true" android:scaleX="1.2" android:scaleY="1.1"/>
+        <LinearLayout android:orientation="vertical" android:id="@+id/appsLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="40dp" android:layout_marginRight="40dp" android:layout_below="@+id/googleCastImageView">
+            <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_biggest" android:layout_marginRight="@dimen/default_margin_biggest" android:text="@string/carousel.google_cast_description" style="@style/SpotifyTextMarshall"/>
+            <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_biggest">
+                <LinearLayout android:orientation="vertical" android:id="@+id/firstAppLayout" android:layout_height="wrap_content" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_widthPercent="33%">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_deezer"/>
+                    <TextView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:text="@string/deezer"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/secondAppLayout" android:layout_height="wrap_content" android:layout_toRightOf="@+id/firstAppLayout" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_widthPercent="34%">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_pandora"/>
+                    <TextView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:text="@string/pandora"/>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@+id/thirdAppLayout" android:layout_height="wrap_content" android:layout_toRightOf="@+id/secondAppLayout" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_widthPercent="33%">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_tidal"/>
+                    <TextView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:text="@string/tidal"/>
+                </LinearLayout>
+            </android.support.percent.PercentRelativeLayout>
+        </LinearLayout>
+        <Button android:layout_gravity="center_horizontal" android:id="@+id/buttonFindCastApps" android:text="@string/find_cast_apps_caps" android:layout_above="@+id/buttonCancel" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+        <Button android:layout_gravity="bottom" android:id="@+id/buttonCancel" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="@string/common_back" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>

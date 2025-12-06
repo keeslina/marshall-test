@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_sounds_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <include layout="@layout/toolbar_simple"/>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_bigger">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sounds_bluetooth_connect" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/TextNormalWhite"/>
+        <com.kyleduo.switchbutton.SwitchButton android:layout_width="30dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/default_margin_bigger" android:layout_alignParentRight="true" android:layout_centerVertical="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:kswBackDrawable="@drawable/two_state_switch" style="@style/SwitchButton"/>
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_bigger">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sounds_network_connect" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/TextNormalWhite"/>
+        <com.kyleduo.switchbutton.SwitchButton android:layout_width="30dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/default_margin_bigger" android:layout_alignParentRight="true" android:layout_centerVertical="true" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:kswBackDrawable="@drawable/two_state_switch" style="@style/SwitchButton"/>
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_bigger">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sounds_preset_store" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/TextNormalWhite"/>
+        <com.kyleduo.switchbutton.SwitchButton android:layout_width="30dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/default_margin_bigger" android:layout_alignParentRight="true" android:layout_centerVertical="true" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:kswBackDrawable="@drawable/two_state_switch" style="@style/SwitchButton"/>
+    </RelativeLayout>
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_bigger">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sounds_preset_fail" android:layout_alignParentLeft="true" android:layout_centerVertical="true" style="@style/TextNormalWhite"/>
+        <com.kyleduo.switchbutton.SwitchButton android:layout_width="30dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/default_margin_bigger" android:layout_alignParentRight="true" android:layout_centerVertical="true" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:kswBackDrawable="@drawable/two_state_switch" style="@style/SwitchButton"/>
+    </RelativeLayout>
+</LinearLayout>

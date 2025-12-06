@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/fragment_setup_tutorial_cloud_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:id="@+id/topTextView" android:layout_marginBottom="@dimen/default_margin" android:text="@string/setup_tutorial_cloud_play_description" style="@style/SetupTutorialTextDescription"/>
+    <android.support.percent.PercentRelativeLayout android:id="@+id/cloudIconsLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/activity_horizontal_margin" android:layout_marginRight="@dimen/activity_horizontal_margin" android:layout_below="@+id/topTextView" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="4%">
+        <LinearLayout android:orientation="vertical" android:id="@+id/firstAppLayout" android:layout_height="wrap_content" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_widthPercent="33%">
+            <FrameLayout style="@style/CloudPlayIconLayoutStyle">
+                <ImageView android:src="@drawable/ic_spotify_connect" style="@style/CloudPlayIconStyle"/>
+            </FrameLayout>
+            <TextView android:text="@string/spotify_connect" style="@style/CloudPlayIconTextStyle"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/secondAppLayout" android:layout_height="wrap_content" android:layout_toRightOf="@+id/firstAppLayout" android:layout_toEndOf="@+id/firstAppLayout" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_widthPercent="34%">
+            <FrameLayout style="@style/CloudPlayIconLayoutStyle">
+                <ImageView android:src="@drawable/ic_airplay" style="@style/CloudPlayIconStyle"/>
+            </FrameLayout>
+            <TextView android:text="@string/airplay" style="@style/CloudPlayIconTextStyle"/>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@+id/thirdAppLayout" android:layout_height="wrap_content" android:layout_toRightOf="@+id/secondAppLayout" android:layout_toEndOf="@+id/secondAppLayout" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:layout_widthPercent="33%">
+            <FrameLayout style="@style/CloudPlayIconLayoutStyle">
+                <ImageView android:src="@drawable/ic_google_cast" style="@style/CloudPlayIconStyle"/>
+            </FrameLayout>
+            <TextView android:text="@string/common.chromecast_built_in" style="@style/CloudPlayIconTextStyle"/>
+        </LinearLayout>
+    </android.support.percent.PercentRelativeLayout>
+    <ImageView android:layout_width="match_parent" android:src="@drawable/image_tutorial_cloud_play" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentBottom="true" android:layout_centerInParent="true" xmlns:ns5="http://schemas.android.com/apk/res-auto" ns5:layout_heightPercent="40%" xmlns:ns6="http://schemas.android.com/apk/res-auto" ns6:layout_marginBottomPercent="17%"/>
+</android.support.percent.PercentRelativeLayout>

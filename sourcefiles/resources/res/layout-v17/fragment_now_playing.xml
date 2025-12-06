@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/fragment_now_playing_0" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+    <ImageView android:id="@+id/blurredBackground" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:alpha="0.4"/>
+    <View android:background="@drawable/default_background" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <RelativeLayout android:id="@+id/actionBar" android:layout_width="match_parent" android:layout_height="?android:attr/actionBarSize">
+        <FrameLayout android:id="@+id/sourceLayout" android:layout_width="@dimen/icon_size_in_nowplaying_footer" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginRight="@dimen/default_margin" android:layout_centerVertical="true" android:layout_marginStart="@dimen/default_margin" android:layout_marginEnd="@dimen/default_margin">
+            <ImageView android:layout_gravity="center" android:id="@+id/imageSource" android:tag="binding_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="centerInside" android:tint="@color/m_secondaryTextColor"/>
+            <TextView android:layout_gravity="center" android:id="@+id/preset" android:tag="binding_3" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/NowPlayingPresetIndexColor"/>
+        </FrameLayout>
+        <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@+id/buttonVolume" android:layout_toRightOf="@+id/sourceLayout" android:layout_centerVertical="true" android:layout_toStartOf="@+id/buttonVolume" android:layout_toEndOf="@+id/sourceLayout">
+            <ImageView android:layout_gravity="center_vertical" android:id="@+id/spotifyLogo" android:tag="binding_4" android:layout_width="67dp" android:layout_height="20dp" android:src="@drawable/ic_spotify_with_text" android:alpha="0.9"/>
+            <TextView android:tag="binding_5" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/NowPlayingTitle"/>
+        </LinearLayout>
+        <ImageButton android:id="@+id/buttonVolume" android:src="@drawable/ic_volume_two_states" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" style="@style/ActionBarButton"/>
+    </RelativeLayout>
+    <FrameLayout android:id="@+id/auxinLayout" android:tag="binding_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/buttonDown" android:layout_below="@+id/actionBar">
+        <android.support.percent.PercentFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:src="@drawable/player_placeholder_aux" android:layout_centerHorizontal="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_aspectRatio="100%" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_heightPercent="44%"/>
+        </android.support.percent.PercentFrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/rcaLayout" android:tag="binding_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/buttonDown" android:layout_below="@+id/actionBar">
+        <android.support.percent.PercentFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:src="@drawable/player_placeholder_rca" android:layout_centerHorizontal="true" xmlns:ns3="http://schemas.android.com/apk/res-auto" ns3:layout_aspectRatio="100%" xmlns:ns4="http://schemas.android.com/apk/res-auto" ns4:layout_heightPercent="44%"/>
+        </android.support.percent.PercentFrameLayout>
+    </FrameLayout>
+    <FrameLayout android:id="@+id/bluetoothLayout" android:tag="binding_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@+id/buttonDown" android:layout_below="@+id/actionBar">
+        <android.support.percent.PercentFrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="match_parent" android:src="@drawable/player_placeholder_bluetooth" android:layout_centerHorizontal="true" xmlns:ns5="http://schemas.android.com/apk/res-auto" ns5:layout_aspectRatio="100%" xmlns:ns6="http://schemas.android.com/apk/res-auto" ns6:layout_heightPercent="44%"/>
+        </android.support.percent.PercentFrameLayout>
+    </FrameLayout>
+    <android.support.percent.PercentRelativeLayout android:tag="binding_9" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginBottom="@dimen/default_margin" android:layout_above="@+id/buttonDown" android:layout_below="@+id/actionBar">
+        <ImageView android:id="@+id/artworkImageView" android:tag="binding_10" android:scaleType="fitCenter" android:adjustViewBounds="true" android:layout_alignParentTop="true" android:layout_centerHorizontal="true" xmlns:ns7="http://schemas.android.com/apk/res-auto" ns7:layout_aspectRatio="100%" xmlns:ns8="http://schemas.android.com/apk/res-auto" ns8:layout_heightPercent="44%"/>
+        <TextView android:id="@+id/textTrackElapsed" android:tag="binding_11" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8dp" android:layout_marginBottom="-8dp" android:layout_toLeftOf="@+id/artworkImageView" android:layout_alignBottom="@+id/artworkImageView" android:layout_marginEnd="8dp" android:layout_toStartOf="@+id/artworkImageView" style="@style/TextSmallDark"/>
+        <TextView android:id="@+id/textTrackDuration" android:tag="binding_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8dp" android:layout_marginBottom="-8dp" android:layout_toRightOf="@+id/artworkImageView" android:layout_alignBottom="@+id/artworkImageView" android:layout_marginStart="8dp" android:layout_toEndOf="@+id/artworkImageView" style="@style/TextSmallDark"/>
+        <ProgressBar android:id="@+id/progressBarPlayPosition" android:tag="binding_13" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="false" android:layout_below="@+id/artworkImageView" android:layout_alignLeft="@+id/artworkImageView" android:layout_alignRight="@+id/artworkImageView" android:layout_alignStart="@+id/artworkImageView" android:layout_alignEnd="@+id/artworkImageView" style="@style/DefaultProgressBar"/>
+        <SeekBar android:id="@+id/seekBarPlayPosition" android:tag="binding_14" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@+id/artworkImageView" android:layout_alignLeft="@+id/artworkImageView" android:layout_alignRight="@+id/artworkImageView" android:layout_alignStart="@+id/artworkImageView" android:layout_alignEnd="@+id/artworkImageView" style="@style/NowPlayingSeekBar"/>
+        <LinearLayout android:gravity="top|center_vertical|center_horizontal|center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin_small" android:layout_below="@+id/artworkImageView">
+            <TextView android:ellipsize="marquee" android:gravity="center" android:id="@+id/multiOrSpeakerName" android:tag="binding_15" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_very_small" android:layout_marginRight="@dimen/default_margin_bigger" android:maxLines="1" android:lines="1" android:scrollHorizontally="true" android:singleLine="true" android:freezesText="true" android:marqueeRepeatLimit="marquee_forever" style="@style/TextNormalWhiteBold"/>
+            <TextView android:ellipsize="marquee" android:gravity="center" android:id="@+id/nowPlayingContent" android:tag="binding_16" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginRight="@dimen/default_margin_bigger" android:maxLines="1" android:lines="1" android:scrollHorizontally="true" android:singleLine="true" android:freezesText="true" android:marqueeRepeatLimit="marquee_forever" style="@style/TextSmallWhite"/>
+            <LinearLayout android:orientation="horizontal" android:id="@+id/playShuffleButtonsLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin" android:layout_marginBottom="@dimen/default_margin_small" android:baselineAligned="false">
+                <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <ToggleButton android:id="@+id/toggleShuffle" android:tag="binding_17" android:background="@drawable/btn_shuffle" android:layout_width="22dp" android:layout_height="18dp" android:textOn="" android:textOff=""/>
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <ImageButton android:layout_gravity="center" android:id="@+id/buttonPrev" android:tag="binding_18" android:src="@drawable/ic_skip_prev_two_states" style="@style/NowPlayingPrevNextButton"/>
+                </FrameLayout>
+                <FrameLayout android:id="@+id/playButtonsLayout" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2">
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ProgressBar android:layout_gravity="center" android:tag="binding_19" android:layout_width="match_parent" android:layout_height="match_parent" android:indeterminate="true" style="@style/BufferingProgress"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:tag="binding_20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_circle"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageButton android:id="@+id/playButton" android:tag="binding_21" android:layout_marginLeft="6dp" android:src="@drawable/btn_play_with_circle_two_states" android:layout_marginStart="6dp" style="@style/PlayPauseButton"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageButton android:id="@+id/pauseButton" android:tag="binding_22" android:src="@drawable/btn_pause_with_circle_two_states" style="@style/PlayPauseButton"/>
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageButton android:id="@+id/stopButton" android:tag="binding_23" android:src="@drawable/btn_stop_with_circle_two_states" style="@style/PlayPauseButton"/>
+                    </LinearLayout>
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <ImageButton android:layout_gravity="center_vertical" android:id="@+id/buttonNext" android:tag="binding_24" android:src="@drawable/ic_skip_next_two_states" style="@style/NowPlayingPrevNextButton"/>
+                </FrameLayout>
+                <FrameLayout android:layout_gravity="center_vertical" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1">
+                    <ToggleButton android:layout_gravity="end" android:id="@+id/toggleRepeat" android:tag="binding_25" android:background="@drawable/btn_repeat" android:layout_width="20dp" android:layout_height="17dp" android:textOn="" android:textOff=""/>
+                </FrameLayout>
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:tag="binding_26" android:layout_width="match_parent" android:layout_height="match_parent">
+                <Button android:id="@+id/buttonAddAsPreset" android:tag="binding_27" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin_bigger" android:text="@string/now_playing_add_to_preset" android:singleLine="true" android:textAllCaps="true" style="?attr/AddToPresetButton"/>
+                <Button android:id="@+id/buttonBrowseStations" android:tag="binding_28" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/default_margin_bigger" android:layout_marginTop="@dimen/default_margin_small" android:layout_marginRight="@dimen/default_margin_bigger" android:text="@string/now_playing_browse_radio" android:singleLine="true" android:textAllCaps="true" style="?attr/ButtonWithOutline"/>
+            </LinearLayout>
+        </LinearLayout>
+    </android.support.percent.PercentRelativeLayout>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin_small" android:layout_alignTop="@+id/buttonDown">
+        <TextView android:tag="binding_29" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/multi_caps" style="@style/NowPlayingFooterText"/>
+        <TextView android:layout_gravity="center_vertical" android:id="@+id/titleTextView" android:tag="binding_30" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/NowPlayingFooterText"/>
+    </LinearLayout>
+    <FrameLayout android:id="@+id/buttonDown" android:layout_width="match_parent" android:layout_height="40dp" android:layout_alignParentBottom="true">
+        <ImageView android:layout_gravity="top|center_vertical|center_horizontal|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/default_margin" android:src="@drawable/ic_down_two_states"/>
+    </FrameLayout>
+</RelativeLayout>

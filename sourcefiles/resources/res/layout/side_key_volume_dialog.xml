@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentRelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/side_key_volume_dialog_0" android:layout_width="match_parent" android:layout_height="wrap_content">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.apps_lib.multiroom.widgets.NoJumpSeekBar android:id="@+id/volumeSeekBar" android:tag="binding_1" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:extra_space_on_thumb="true" style="@style/VolumeSeekBar"/>
+        <ProgressBar android:id="@+id/volumeProgress" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:progress="10" android:indeterminate="false" style="?android:attr/progressBarStyleHorizontal"/>
+    </FrameLayout>
+</android.support.percent.PercentRelativeLayout>

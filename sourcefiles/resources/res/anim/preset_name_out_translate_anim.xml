@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="utf-8"?>
+<translate xmlns:android="http://schemas.android.com/apk/res/android" android:duration="@integer/pre_populating_presets_out_animation_duration" android:fillBefore="true" android:startOffset="@integer/pre_populating_presets_offset" android:fromYDelta="18%p" android:toYDelta="-15%p"/>

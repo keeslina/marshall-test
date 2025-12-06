@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:gravity="center_horizontal" android:orientation="vertical" android:id="@+id/activePart" android:tag="layout/fragment_source_rca_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0">
+    <Space android:layout_width="match_parent" android:layout_height="@dimen/default_margin_biggest"/>
+    <Button android:id="@+id/buttonActivate" android:tag="binding_1" android:layout_marginBottom="@dimen/default_margin_bigger" android:textAllCaps="true" style="?attr/DefaultButton"/>
+    <ProgressBar android:id="@+id/activatingProgress" android:tag="binding_2" android:layout_marginBottom="@dimen/default_margin" style="@style/LoadingIndicator"/>
+</LinearLayout>

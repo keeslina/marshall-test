@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<android.support.percent.PercentFrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:tag="layout/activity_update_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.v4.view.ViewPager android:id="@+id/pager" android:layout_width="match_parent" android:layout_height="match_parent"/>
+    <android.support.percent.PercentRelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@+id/layoutToHide" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <com.zoundindustries.marshall.widgets.CubePagerIndicator android:gravity="center" android:id="@+id/cubeIndicator" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin_biggest"/>
+            <Button android:gravity="center" android:id="@+id/skipButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_margin" android:text="@string/update_activity_skip_button" style="?attr/TransparentButton"/>
+        </LinearLayout>
+    </android.support.percent.PercentRelativeLayout>
+</android.support.percent.PercentFrameLayout>

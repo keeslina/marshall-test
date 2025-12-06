@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:tag="layout/activity_presets_adding_failed_0" android:layout_width="match_parent" android:layout_height="match_parent">
+    <android.support.percent.PercentRelativeLayout android:paddingLeft="@dimen/default_margin_biggest" android:paddingRight="@dimen/default_margin_biggest" android:paddingBottom="@dimen/default_margin_small" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <TextView android:gravity="center_horizontal" android:id="@+id/setup_presets_choose_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preset_adding_failed_title" android:layout_centerHorizontal="true" android:textAllCaps="true" xmlns:ns1="http://schemas.android.com/apk/res-auto" ns1:layout_marginTopPercent="20%" style="@style/DialogViewTitleStyle"/>
+        <TextView android:gravity="center_horizontal" android:id="@+id/textView2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25dp" android:text="@string/preset_adding_failed_content1" android:layout_below="@+id/setup_presets_choose_question" android:layout_centerHorizontal="true" xmlns:ns2="http://schemas.android.com/apk/res-auto" ns2:layout_marginTopPercent="1%" style="@style/DialogViewContentStyle"/>
+        <Button android:id="@+id/buttonTryAgain" android:layout_marginBottom="@dimen/default_margin_small" android:text="@string/btn_try_again_caps" android:layout_above="@+id/buttonSkip" android:layout_centerHorizontal="true" style="?attr/DefaultButton"/>
+        <Button android:id="@+id/buttonSkip" android:text="@string/common_back" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="?attr/TransparentButton"/>
+    </android.support.percent.PercentRelativeLayout>
+</LinearLayout>
